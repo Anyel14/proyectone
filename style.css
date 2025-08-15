@@ -1,0 +1,167 @@
+/* === ESTILOS GENERALES === */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background-color: #f9f9f9;
+}
+
+/* Botones */
+.btn {
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Navbar */
+.navbar {
+  font-weight: 500;
+}
+
+.nav-link {
+  transition: color 0.3s;
+}
+
+.nav-link:hover {
+  color: #ffc107;
+}
+
+/* HERO */
+.bg-dark {
+  background: linear-gradient(135deg, #007bff, #0056b3);
+}
+
+/* Imágenes */
+img {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Cards de servicios */
+.card {
+  border: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px) rotate(-1deg);
+  box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+}
+
+/* Carrusel */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(255, 255, 255, 0.6);
+  border-radius: 50%;
+  padding: 10px;
+}
+
+/* === PORTAFOLIO / SHOWCASE CON EFECTO BARAJEO === */
+.showcase {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  padding: 20px 0;
+  scroll-behavior: smooth;
+}
+
+.showcase .card {
+  flex: 0 0 auto;
+  width: 250px;
+  border-radius: 15px;
+  overflow: hidden;
+  animation: shuffle 6s infinite;
+  position: relative;
+}
+
+.showcase img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Animación de barajeo */
+@keyframes shuffle {
+  0% { transform: rotate(0deg) translateY(0); }
+  25% { transform: rotate(2deg) translateY(-10px); }
+  50% { transform: rotate(-2deg) translateY(10px); }
+  75% { transform: rotate(1deg) translateY(-5px); }
+  100% { transform: rotate(0deg) translateY(0); }
+}
+
+/* Sección ambient logos */
+.section-ambient {
+  background: linear-gradient(135deg, #00bcd4, #007bff);
+  padding: 40px 0;
+}
+
+/* Suscripción */
+form input[type="email"] {
+  border-radius: 50px;
+  padding: 15px;
+  border: none;
+}
+
+form button {
+  border-radius: 50px;
+}
+
+/* Scrollbar bonito */
+.showcase::-webkit-scrollbar {
+  height: 8px;
+}
+
+.showcase::-webkit-scrollbar-thumb {
+  background: #007bff;
+  border-radius: 4px;
+}
+
+.showcase::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+ /* ESTILOS DROPDOWN DE SERVICIOS */
+        .navbar-nav .dropdown-menu {
+            background-color: #0056b3;
+            border: none;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            border-radius: 10px;
+            margin-top: 8px;
+        }
+        
+        .dropdown-item {
+            color: #ffffff;
+            font-weight: 500;
+            padding: 12px 20px;
+            transition: all 0.3s ease;
+            border-radius: 6px;
+            margin: 2px 8px;
+        }
+        
+        .dropdown-item:hover {
+            background-color: #ffc107;
+            color: #000;
+            transform: translateX(5px);
+        }
+        
+        .dropdown-toggle::after {
+            margin-left: 0.5rem;
+        }
+
+        .dropdown-divider {
+            border-color: #ffffff40;
+            margin: 8px 0;
+        }
+
+        /* No seleccionar texto */
+* {
+    user-select: none;
+}

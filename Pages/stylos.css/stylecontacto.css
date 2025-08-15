@@ -1,0 +1,114 @@
+body {
+  background: linear-gradient(135deg, #007bff, #00bcd4);
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+#contacto {
+  padding: 50px 0; /* menos espacio que antes */
+}
+
+/* Animación */
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.contact-card,
+.contact-form {
+  animation: fadeUp 0.8s ease forwards;
+  opacity: 0;
+}
+
+/* Para que aparezcan en diferente tiempo */
+.contact-card:nth-child(1) {
+  animation-delay: 0.2s;
+}
+.contact-card:nth-child(2) {
+  animation-delay: 0.4s;
+}
+.contact-card:nth-child(3) {
+  animation-delay: 0.6s;
+}
+.contact-form {
+  animation-delay: 0.8s;
+}
+
+.contact-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.contact-form input,
+.contact-form textarea {
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 10px rgba(0,123,255,0.2);
+}
+
+.contact-form button {
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #0056b3;
+  transform: translateY(-2px);
+}
+
+.join-us {
+  background: linear-gradient(135deg, #00bcd4, #007bff);
+  color: white;
+  opacity: 0;
+  transform: translateY(50px);
+  animation: fadeUp 1s ease forwards;
+  animation-delay: 0.3s;
+  border-radius: 15px;
+  margin: 50px 0;
+  padding: 60px 20px;
+}
+
+.join-us input,
+.join-us button {
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.join-us input:focus {
+  box-shadow: 0 0 10px rgba(255,255,255,0.5);
+  border-color: #fff;
+}
+
+.join-us button:hover {
+  background-color: #0056b3;
+  transform: translateY(-2px);
+}
+
+/* Animación */
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
